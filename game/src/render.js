@@ -190,7 +190,7 @@ export function createRenderer(canvas) {
   }
 
   function drawPanel(title, lines, prompt) {
-    const width = 640;
+    const width = 800;
     const top = 132;
     const lineHeight = 32;
     const height = top + lines.length * lineHeight + 72;
